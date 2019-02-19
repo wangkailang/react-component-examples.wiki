@@ -18,7 +18,7 @@ toContain()
 toThrow() // 异常 
 ```
 ## Jest mock
-类似 sinon
+类似 `sinon.spy()`
 ```javascript
 function forEach(items, callback) {
   for (let index = 0; index < items.length; index ++) {
